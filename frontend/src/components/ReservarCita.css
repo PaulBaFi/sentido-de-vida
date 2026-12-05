@@ -1,0 +1,290 @@
+
+.reserva-contenedor {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #243b30;
+}
+
+.reserva-volver {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border: none;
+  background: transparent;
+  color: #28764a;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reserva-volver:hover {
+  text-decoration: underline;
+}
+
+.reserva-encabezado {
+  margin-bottom: 28px;
+}
+
+.reserva-etiqueta {
+  color: #28764a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.reserva-encabezado h2 {
+  margin: 10px 0;
+  font-size: 27px;
+  color: #233b30;
+}
+
+.reserva-encabezado p {
+  color: #788b7e;
+  line-height: 1.6;
+}
+
+.reserva-tarjeta {
+  padding: 32px;
+  border: 1px solid #e0e9e3;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 30px #183f2708;
+}
+
+.reserva-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.reserva-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.reserva-campo label {
+  color: #344a3d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.reserva-campo select,
+.reserva-campo input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #d4e2d9;
+  border-radius: 10px;
+  outline: none;
+  color: #2b4033;
+  background: white;
+  font-size: 14px;
+}
+
+.reserva-campo select:focus,
+.reserva-campo input:focus {
+  border-color: #28764a;
+  box-shadow: 0 0 0 3px #28764a18;
+}
+
+.reserva-campo small {
+  color: #8a6a40;
+  font-size: 12px;
+}
+
+.reserva-detalle-servicio {
+  margin-top: 28px;
+  padding: 20px;
+  border: 1px solid #dcebe1;
+  border-radius: 12px;
+  background: #f2f8f4;
+}
+
+.reserva-detalle-servicio strong {
+  color: #245b39;
+  font-size: 16px;
+}
+
+.reserva-detalle-servicio p {
+  margin: 9px 0 0;
+  color: #617a69;
+  font-size: 14px;
+}
+
+.reserva-horarios {
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid #e5ece7;
+}
+
+.reserva-horarios h3 {
+  margin: 0 0 20px;
+  color: #294333;
+  font-size: 19px;
+}
+
+.reserva-lista-horarios {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(145px, 1fr));
+  gap: 12px;
+}
+
+.reserva-hora {
+  padding: 13px 10px;
+  border: 1px solid #d4e3d9;
+  border-radius: 10px;
+  background: white;
+  color: #3c6450;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reserva-hora:hover {
+  border-color: #28764a;
+  background: #f1f8f3;
+}
+
+.reserva-hora.activa {
+  background: #28764a;
+  color: #ffffff;
+  border-color: #28764a;
+}
+
+.reserva-mensaje {
+  padding: 18px;
+  border-radius: 10px;
+  background: #f4f7f5;
+  color: #718176;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.reserva-error {
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #a23632;
+  font-size: 14px;
+}
+
+.reserva-acciones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #e5ece7;
+}
+
+.reserva-acciones p {
+  max-width: 440px;
+  color: #738577;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.reserva-boton {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #28764a;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.reserva-boton:hover {
+  background: #1b603c;
+}
+
+.reserva-boton:disabled {
+  background: #b1c8b9;
+  cursor: not-allowed;
+}
+
+.reserva-confirmacion {
+  max-width: 650px;
+  padding: 36px;
+  border: 1px solid #deebe1;
+  border-radius: 18px;
+  background: white;
+}
+
+.reserva-confirmacion-icono {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e0f2e6;
+  color: #28764a;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.reserva-confirmacion h2 {
+  color: #24653e;
+  margin-top: 23px;
+}
+
+.reserva-confirmacion > p {
+  color: #718176;
+  line-height: 1.7;
+}
+
+.reserva-resumen {
+  margin: 25px 0;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f3f7f4;
+}
+
+.reserva-resumen p {
+  margin: 11px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.reserva-id {
+  overflow-wrap: anywhere;
+}
+
+.reserva-aviso {
+  padding: 14px;
+  background: #fff9ed;
+  border-radius: 10px;
+  color: #88692f !important;
+}
+
+@media (max-width: 760px) {
+  .reserva-tarjeta {
+    padding: 20px;
+  }
+
+  .reserva-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .reserva-acciones {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .reserva-boton {
+    width: 100%;
+  }
+
+  .reserva-confirmacion {
+    padding: 24px;
+  }
+}

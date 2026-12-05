@@ -1,0 +1,387 @@
+
+/* BOTÓN DEL FORMULARIO DE RESERVA */
+
+.pup-boton-ver {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border: 1px solid #b8dac4;
+  border-radius: 10px;
+  background: #f0f8f2;
+  color: #267347;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pup-boton-ver:hover:not(:disabled) {
+  background: #e3f2e8;
+}
+
+.pup-boton-ver:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* FONDO DEL MODAL */
+
+.pup-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(16, 38, 25, 0.65);
+}
+
+/* VENTANA */
+
+.pup-ventana {
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 65px rgba(0, 0, 0, 0.2);
+  color: #294834;
+}
+
+.pup-barra {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e0eae3;
+}
+
+.pup-etiqueta {
+  color: #28764a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.pup-barra h2 {
+  margin: 9px 0 0;
+  font-size: 24px;
+  color: #254b34;
+}
+
+.pup-cerrar {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: #edf4ef;
+  color: #345f44;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* IDENTIDAD PROFESIONAL */
+
+.pup-identidad {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.pup-foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 130px;
+  height: 145px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #e3f2e8;
+  color: #28764a;
+}
+
+.pup-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pup-foto > span {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.pup-presentacion h3 {
+  margin: 9px 0;
+  color: #254b34;
+  font-size: 22px;
+}
+
+.pup-presentacion p {
+  margin: 0 0 14px;
+  color: #6c8775;
+  font-size: 14px;
+}
+
+.pup-colegiatura {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #eaf5ee;
+  color: #267347;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* SECCIONES */
+
+.pup-seccion {
+  padding: 22px 0;
+  border-top: 1px solid #e8eee9;
+}
+
+.pup-seccion h4 {
+  margin: 0 0 17px;
+  color: #254b34;
+  font-size: 17px;
+}
+
+.pup-datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pup-datos > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.pup-datos span {
+  color: #859589;
+  font-size: 12px;
+}
+
+.pup-datos strong {
+  color: #294834;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.pup-texto {
+  margin: 0;
+  color: #607a68;
+  font-size: 14px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.pup-aviso {
+  padding: 16px;
+  border-radius: 11px;
+  background: #f0f7f2;
+  color: #4a7358;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.pup-mensaje,
+.pup-error {
+  margin: 25px 0;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.pup-mensaje {
+  background: #f1f7f3;
+  color: #587460;
+}
+
+.pup-error {
+  background: #fff0ee;
+  color: #ad423a;
+}
+
+/* PIE */
+
+.pup-pie {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 25px;
+}
+
+.pup-boton-cerrar {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #28764a;
+  color: white;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pup-boton-cerrar:hover {
+  background: #1c603a;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .pup-fondo {
+    padding: 10px;
+  }
+
+  .pup-ventana {
+    max-height: 95vh;
+    padding: 20px;
+  }
+
+  .pup-identidad {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pup-datos {
+    grid-template-columns: 1fr;
+  }
+
+  .pup-foto {
+    width: 105px;
+    height: 115px;
+  }
+
+  .pup-pie,
+  .pup-boton-cerrar {
+    width: 100%;
+  }
+}
+
+/* DOCUMENTOS PROFESIONALES */
+
+.pup-certificados {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pup-documento {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid #dfeae2;
+  border-radius: 12px;
+  background: #f9fcfa;
+}
+
+.pup-documento strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #294834;
+  font-size: 14px;
+}
+
+.pup-documento p {
+  margin: 4px 0;
+  color: #7b9081;
+  font-size: 12px;
+}
+
+.pup-acciones-doc {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pup-acciones-doc button,
+.pup-cerrar-pdf {
+  padding: 10px 14px;
+  border: 1px solid #b8dac4;
+  border-radius: 9px;
+  background: #fff;
+  color: #267347;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pup-acciones-doc button:hover,
+.pup-cerrar-pdf:hover {
+  background: #e9f5ed;
+}
+
+.pup-acciones-doc button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pup-verificado {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #e5f4e9;
+  color: #247245;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* VISOR INTERNO DE DOCUMENTOS */
+
+.pup-visor-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.pup-visor-encabezado h4 {
+  margin: 0;
+}
+
+.pup-visor-pdf {
+  display: block;
+  width: 100%;
+  height: 480px;
+  border: 1px solid #dfeae2;
+  border-radius: 12px;
+  background: white;
+}
+
+@media (max-width: 600px) {
+  .pup-documento {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pup-acciones-doc button {
+    flex: 1;
+  }
+
+  .pup-visor-encabezado {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pup-visor-pdf {
+    height: 350px;
+  }
+}

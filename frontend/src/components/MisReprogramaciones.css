@@ -1,0 +1,313 @@
+
+.reprog-contenedor {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  color: #263e30;
+}
+
+.reprog-volver {
+  margin-bottom: 20px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  color: #28764a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reprog-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.reprog-etiqueta {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #28764a;
+}
+
+.reprog-encabezado h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.reprog-encabezado p {
+  color: #7d8e82;
+  font-size: 14px;
+}
+
+.reprog-actualizar {
+  padding: 12px 20px;
+  border: 1px solid #d3e5d9;
+  border-radius: 10px;
+  background: white;
+  color: #28764a;
+  cursor: pointer;
+}
+
+.reprog-resumen {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.reprog-indicador {
+  padding: 24px;
+  background: white;
+  border: 1px solid #e0eae3;
+  border-radius: 15px;
+}
+
+.reprog-indicador span {
+  display: block;
+  color: #788a7d;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.reprog-indicador strong {
+  font-size: 30px;
+  color: #28764a;
+}
+
+.reprog-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.reprog-filtro {
+  padding: 12px 18px;
+  border: 1px solid #dce8e0;
+  border-radius: 10px;
+  background: white;
+  color: #607766;
+  cursor: pointer;
+}
+
+.reprog-filtro.activo {
+  background: #28764a;
+  color: white;
+  border-color: #28764a;
+}
+
+.reprog-listado {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reprog-tarjeta {
+  padding: 27px;
+  background: white;
+  border: 1px solid #e0eae3;
+  border-radius: 16px;
+}
+
+.reprog-tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.reprog-tarjeta-header h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.reprog-tarjeta-header p {
+  color: #7d8e82;
+  font-size: 14px;
+}
+
+.reprog-estado {
+  padding: 9px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.reprog-estado.pendiente {
+  background: #fff2d9;
+  color: #92691c;
+}
+
+.reprog-estado.aprobada {
+  background: #e4f4e9;
+  color: #227044;
+}
+
+.reprog-estado.rechazada {
+  background: #f8e8e8;
+  color: #a34540;
+}
+
+.reprog-horarios {
+  display: grid;
+  grid-template-columns: 1fr 50px 1fr;
+  align-items: center;
+  gap: 15px;
+  margin: 24px 0;
+}
+
+.reprog-horario {
+  padding: 20px;
+  border: 1px solid #e1ebe4;
+  border-radius: 12px;
+  background: #f7f9f7;
+}
+
+.reprog-horario.nuevo {
+  background: #eff7f1;
+  border-color: #d2e6d8;
+}
+
+.reprog-horario span {
+  display: block;
+  color: #788a7d;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.reprog-horario strong {
+  font-size: 18px;
+  color: #294b36;
+}
+
+.reprog-horario p {
+  color: #607b68;
+}
+
+.reprog-flecha {
+  text-align: center;
+  font-size: 25px;
+  color: #28764a;
+}
+
+.reprog-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #e7eee8;
+}
+
+.reprog-detalles span {
+  color: #7b8d80;
+  font-size: 12px;
+}
+
+.reprog-detalles p {
+  color: #344d3c;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.reprog-aviso {
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.reprog-aviso.pendiente {
+  background: #fff7e8;
+  color: #856326;
+}
+
+.reprog-aviso.aprobada {
+  background: #e8f5ec;
+  color: #287049;
+}
+
+.reprog-aviso.rechazada {
+  background: #fbedec;
+  color: #a04740;
+}
+
+.reprog-pie {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e7eee9;
+  color: #869487;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.reprog-vacio {
+  padding: 65px 25px;
+  border: 1px solid #e0eae3;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+}
+
+.reprog-icono {
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+.reprog-vacio h3 {
+  color: #294834;
+}
+
+.reprog-vacio p {
+  max-width: 450px;
+  margin: 0 auto;
+  color: #809084;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.reprog-error {
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #9b3934;
+}
+
+.reprog-error button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #9b3934;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .reprog-resumen {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .reprog-encabezado,
+  .reprog-tarjeta-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reprog-horarios,
+  .reprog-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .reprog-flecha {
+    transform: rotate(90deg);
+  }
+
+  .reprog-tarjeta {
+    padding: 20px;
+  }
+}

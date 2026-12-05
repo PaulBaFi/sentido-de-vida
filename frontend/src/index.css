@@ -1,0 +1,217 @@
+
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #233b30;
+  background: #f3f7f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =====================================
+   LOGIN
+===================================== */
+
+.pagina {
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f7f4;
+}
+
+.tarjeta-login {
+  width: 100%;
+  max-width: 1000px;
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 43% 57%;
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow:
+    0 20px 65px rgba(19, 64, 38, 0.1);
+}
+
+.presentacion {
+  background: linear-gradient(
+    150deg,
+    #195f3e,
+    #2e8156
+  );
+  color: white;
+  padding: 55px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  background: white;
+  color: #216c47;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 24px;
+  margin-bottom: 28px;
+}
+
+.presentacion h1 {
+  color: white;
+  font-size: 40px;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.presentacion p {
+  color: #e3f2e8;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.presentacion-pie {
+  margin-top: 65px;
+  padding-top: 22px;
+  border-top: 1px solid #ffffff40;
+  font-size: 13px;
+  color: #d8eee0;
+}
+
+.formulario-seccion {
+  padding: 70px 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.etiqueta {
+  color: #28764a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.encabezado h2 {
+  color: #24372d;
+  margin: 14px 0 8px;
+  font-size: 32px;
+}
+
+.encabezado p {
+  margin: 0 0 34px;
+  color: #77877f;
+}
+
+.campo {
+  margin-bottom: 22px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 9px;
+  color: #33483b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d7e2da;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: #22372c;
+}
+
+.campo input:focus {
+  border-color: #28764a;
+  box-shadow: 0 0 0 3px #28764a20;
+}
+
+.boton-principal {
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #28764a;
+  color: white;
+  font-weight: 600;
+}
+
+.boton-principal:hover {
+  background: #1c5c38;
+}
+
+.boton-principal:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mensaje-error {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fff0ef;
+  color: #a63732;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.pie-formulario {
+  margin-top: 35px;
+  color: #88968d;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVE LOGIN
+===================================== */
+
+@media (max-width: 760px) {
+  .pagina {
+    padding: 15px;
+  }
+
+  .tarjeta-login {
+    grid-template-columns: 1fr;
+  }
+
+  .presentacion {
+    padding: 30px;
+  }
+
+  .presentacion h1 {
+    font-size: 30px;
+  }
+
+  .presentacion-pie {
+    margin-top: 15px;
+  }
+
+  .formulario-seccion {
+    padding: 35px 25px;
+  }
+}

@@ -1,0 +1,315 @@
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f7f4;
+}
+
+/* ========================================
+   PÁGINA DE INICIO DE SESIÓN
+======================================== */
+
+.inicio-pagina {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f3f7f4;
+}
+
+/* ========================================
+   TARJETA
+======================================== */
+
+.inicio-tarjeta {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #deebe2;
+  border-radius: 20px;
+  box-shadow:
+    0 12px 45px rgba(24, 70, 44, 0.07);
+}
+
+/* ========================================
+   LOGOTIPO
+======================================== */
+
+.inicio-logo {
+  display: grid;
+  place-items: center;
+
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 22px;
+
+  border-radius: 17px;
+
+  background: #1d5d3e;
+  color: white;
+
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* ========================================
+   ENCABEZADO
+======================================== */
+
+.inicio-encabezado {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.inicio-etiqueta {
+  color: #28764a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.inicio-encabezado h1 {
+  margin: 12px 0;
+  color: #1c5b3b;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.inicio-encabezado p {
+  margin: 0;
+  color: #839386;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   FORMULARIO
+======================================== */
+
+.inicio-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.inicio-formulario h2 {
+  margin: 0;
+  color: #263e30;
+  font-size: 23px;
+}
+
+.inicio-descripcion {
+  margin: -10px 0 6px;
+  color: #859487;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   CAMPOS
+======================================== */
+
+.inicio-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.inicio-campo > label {
+  color: #405d49;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.inicio-campo > input {
+  width: 100%;
+  min-height: 48px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #d4e2d8;
+  border-radius: 10px;
+
+  background: white;
+  color: #263e30;
+
+  font-size: 14px;
+}
+
+.inicio-campo > input:focus {
+  border-color: #28764a;
+  outline: 2px solid #c3e3cd;
+}
+
+.inicio-campo > input:disabled {
+  background: #f4f7f5;
+}
+
+/* ========================================
+   MOSTRAR CONTRASEÑA
+======================================== */
+
+.inicio-mostrar {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 3px;
+
+  color: #667e6e;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.inicio-mostrar input {
+  width: 16px;
+  height: 16px;
+
+  accent-color: #28764a;
+}
+
+/* ========================================
+   BOTÓN INICIAR SESIÓN
+======================================== */
+
+.inicio-boton {
+  width: 100%;
+  padding: 15px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #28764a;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.inicio-boton:hover {
+  background: #1c603b;
+}
+
+.inicio-boton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   REGISTRO DE PACIENTE
+======================================== */
+
+.inicio-registro {
+  margin-top: 30px;
+  padding-top: 25px;
+
+  border-top: 1px solid #e5eee7;
+  text-align: center;
+}
+
+.inicio-registro p {
+  margin: 0 0 13px;
+  color: #819084;
+  font-size: 13px;
+}
+
+.inicio-boton-registro {
+  width: 100%;
+  padding: 13px 18px;
+
+  border: 1px solid #cde1d3;
+  border-radius: 10px;
+
+  background: #eff7f1;
+  color: #28764a;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.inicio-boton-registro:hover {
+  background: #e1f1e6;
+}
+
+.inicio-boton-registro:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   MENSAJE DE ERROR
+======================================== */
+
+.inicio-error {
+  padding: 15px;
+
+  border: 1px solid #f0d0cb;
+  border-radius: 10px;
+
+  background: #fff0ee;
+  color: #a23e38;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   PIE DE PÁGINA
+======================================== */
+
+.inicio-pie {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.inicio-pie p {
+  margin: 5px 0;
+  color: #a0ada3;
+  font-size: 11px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+  .inicio-pagina {
+    padding: 20px 12px;
+  }
+
+  .inicio-tarjeta {
+    padding: 28px 22px;
+  }
+
+  .inicio-encabezado h1 {
+    font-size: 29px;
+  }
+
+  .inicio-formulario h2 {
+    font-size: 21px;
+  }
+}

@@ -1,0 +1,379 @@
+
+.adminhor-contenedor {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  color: #263e30;
+}
+
+.adminhor-volver {
+  border: none;
+  background: transparent;
+  color: #28764a;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminhor-encabezado,
+.adminhor-seccion-header,
+.adminhor-tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.adminhor-encabezado {
+  margin-bottom: 25px;
+}
+
+.adminhor-etiqueta {
+  color: #28764a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.adminhor-encabezado h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.adminhor-encabezado p,
+.adminhor-seccion-header p {
+  color: #7c8d80;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.adminhor-principal,
+.adminhor-secundario,
+.adminhor-peligro {
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminhor-principal {
+  border: 1px solid #28764a;
+  background: #28764a;
+  color: white;
+}
+
+.adminhor-secundario {
+  border: 1px solid #d1e3d7;
+  background: white;
+  color: #28764a;
+}
+
+.adminhor-peligro {
+  border: 1px solid #e2bcb8;
+  background: #fff2f0;
+  color: #a34540;
+}
+
+.adminhor-contenedor button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* SELECTOR */
+
+.adminhor-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid #dfeae2;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminhor-selector label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.adminhor-selector select {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  border: 1px solid #d2e2d7;
+  border-radius: 9px;
+  background: white;
+  color: #263e30;
+  font: inherit;
+}
+
+.adminhor-ayuda {
+  margin: 0;
+  color: #7a8b7d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* PESTAÑAS */
+
+.adminhor-pestanas {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 26px;
+  flex-wrap: wrap;
+}
+
+.adminhor-pestana {
+  padding: 13px 20px;
+  border: 1px solid #d9e6dd;
+  border-radius: 10px;
+  background: white;
+  color: #54705c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminhor-pestana.activa {
+  background: #28764a;
+  border-color: #28764a;
+  color: white;
+}
+
+/* ENCABEZADOS */
+
+.adminhor-seccion-header {
+  margin-bottom: 24px;
+}
+
+.adminhor-seccion-header h3 {
+  margin: 0;
+  color: #2d4c38;
+  font-size: 21px;
+}
+
+.adminhor-seccion-header p {
+  margin: 8px 0 0;
+}
+
+/* FORMULARIOS */
+
+.adminhor-formulario {
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #dbe9df;
+  border-radius: 15px;
+  background: #f8fbf9;
+}
+
+.adminhor-formulario > h3 {
+  margin: 0 0 22px;
+  font-size: 20px;
+}
+
+.adminhor-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.adminhor-campos label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #405b49;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.adminhor-campos input,
+.adminhor-campos select,
+.adminhor-campos textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d2e2d7;
+  border-radius: 9px;
+  background: white;
+  color: #263e30;
+  font: inherit;
+}
+
+.adminhor-campos textarea {
+  resize: vertical;
+}
+
+.adminhor-campo-ancho {
+  grid-column: 1 / -1;
+}
+
+.adminhor-advertencia {
+  margin-top: 22px;
+  padding: 16px;
+  border: 1px solid #f0dfbf;
+  border-radius: 10px;
+  background: #fff8ea;
+  color: #88642b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.adminhor-confirmacion {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 20px 0;
+  color: #355d43;
+  font-size: 13px;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.adminhor-confirmacion input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: #28764a;
+}
+
+.adminhor-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+/* TARJETAS */
+
+.adminhor-listado {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.adminhor-tarjeta {
+  padding: 24px;
+  border: 1px solid #dfeae2;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminhor-tarjeta h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.adminhor-estado {
+  padding: 8px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.adminhor-estado.activo {
+  background: #e4f4e9;
+  color: #237047;
+}
+
+.adminhor-estado.inactivo {
+  background: #f7e9e8;
+  color: #a34540;
+}
+
+.adminhor-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 23px;
+}
+
+.adminhor-detalles > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.adminhor-detalles span {
+  color: #7b8d80;
+  font-size: 12px;
+}
+
+.adminhor-detalles strong {
+  color: #2b523b;
+  font-size: 15px;
+}
+
+.adminhor-motivo,
+.adminhor-nota {
+  color: #7c8c80;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.adminhor-nota {
+  margin-top: 24px;
+}
+
+/* MENSAJES */
+
+.adminhor-exito {
+  margin-bottom: 20px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #e5f5e9;
+  color: #216e40;
+}
+
+.adminhor-error {
+  margin: 15px 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #9b3934;
+  font-size: 14px;
+}
+
+.adminhor-vacio {
+  padding: 60px 25px;
+  border: 1px solid #dfeae2;
+  border-radius: 15px;
+  background: white;
+  text-align: center;
+  color: #809084;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 780px) {
+  .adminhor-encabezado,
+  .adminhor-seccion-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .adminhor-listado,
+  .adminhor-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .adminhor-campo-ancho {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .adminhor-formulario,
+  .adminhor-tarjeta {
+    padding: 19px;
+  }
+
+  .adminhor-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .adminhor-acciones {
+    flex-direction: column;
+  }
+}

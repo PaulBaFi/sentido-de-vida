@@ -1,0 +1,433 @@
+
+.adminpsi-contenedor {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  color: #263e30;
+}
+
+.adminpsi-volver {
+  margin-bottom: 20px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  color: #28764a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminpsi-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.adminpsi-etiqueta {
+  color: #28764a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.adminpsi-encabezado h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.adminpsi-encabezado p {
+  color: #7d8d81;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.adminpsi-actualizar,
+.adminpsi-secundario {
+  padding: 12px 18px;
+  border: 1px solid #d2e4d7;
+  border-radius: 10px;
+  background: white;
+  color: #28764a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* INDICADORES */
+
+.adminpsi-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.adminpsi-indicador {
+  padding: 24px;
+  border: 1px solid #e0eae3;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminpsi-indicador span {
+  display: block;
+  color: #7d8d81;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.adminpsi-indicador strong {
+  color: #28764a;
+  font-size: 30px;
+}
+
+/* FILTROS */
+
+.adminpsi-filtros {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #e0eae3;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminpsi-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.adminpsi-campo label {
+  color: #425d4a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.adminpsi-campo input,
+.adminpsi-campo select {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  border: 1px solid #d2e1d7;
+  border-radius: 9px;
+  background: white;
+  color: #263e30;
+  font: inherit;
+}
+
+/* TARJETAS */
+
+.adminpsi-listado {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.adminpsi-tarjeta {
+  padding: 27px;
+  border: 1px solid #dfe9e2;
+  border-radius: 16px;
+  background: white;
+}
+
+.adminpsi-tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.adminpsi-perfil {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.adminpsi-avatar {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e5f2e9;
+  color: #28764a;
+  font-size: 25px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.adminpsi-perfil h3 {
+  margin: 7px 0;
+  font-size: 20px;
+}
+
+.adminpsi-perfil p {
+  margin: 0;
+  color: #7d8d81;
+  font-size: 14px;
+}
+
+.adminpsi-estado {
+  padding: 9px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.adminpsi-estado.activo {
+  color: #237047;
+  background: #e4f4e9;
+}
+
+.adminpsi-estado.inactivo {
+  color: #a34540;
+  background: #f7e9e8;
+}
+
+.adminpsi-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.adminpsi-detalles div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.adminpsi-detalles span {
+  color: #7d8d81;
+  font-size: 12px;
+}
+
+.adminpsi-detalles strong {
+  color: #344d3c;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.adminpsi-acciones {
+  margin-top: 25px;
+}
+
+.adminpsi-boton {
+  padding: 12px 19px;
+  border: none;
+  border-radius: 9px;
+  background: #28764a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* EDICIÓN */
+
+.adminpsi-formulario {
+  margin-top: 24px;
+  padding: 25px;
+  border: 1px solid #d6e6da;
+  border-radius: 13px;
+  background: #f8fbf9;
+}
+
+.adminpsi-formulario h4 {
+  margin: 0 0 10px;
+  color: #2e513a;
+  font-size: 19px;
+}
+
+.adminpsi-formulario p {
+  color: #7d8d81;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.adminpsi-formulario label {
+  display: block;
+  margin: 20px 0 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.adminpsi-formulario input,
+.adminpsi-formulario textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d3e1d7;
+  border-radius: 9px;
+  background: white;
+  color: #263e30;
+  font: inherit;
+}
+
+.adminpsi-formulario textarea {
+  resize: vertical;
+}
+
+.adminpsi-formulario-acciones {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.adminpsi-boton:disabled,
+.adminpsi-actualizar:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* MENSAJES */
+
+.adminpsi-vacio {
+  padding: 65px 25px;
+  border: 1px solid #e0eae3;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+}
+
+.adminpsi-icono {
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+.adminpsi-vacio p {
+  color: #819084;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.adminpsi-exito {
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #e5f5e9;
+  color: #216e40;
+}
+
+.adminpsi-error {
+  padding: 17px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #9b3934;
+  font-size: 14px;
+}
+
+.adminpsi-error button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #9b3934;
+  color: white;
+  cursor: pointer;
+}
+
+.adminpsi-pie {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #e7eee9;
+  color: #879487;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.adminpsi-nota {
+  margin-top: 25px;
+  color: #819084;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .adminpsi-encabezado,
+  .adminpsi-tarjeta-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .adminpsi-resumen,
+  .adminpsi-filtros,
+  .adminpsi-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .adminpsi-tarjeta,
+  .adminpsi-formulario {
+    padding: 20px;
+  }
+}
+
+.adminpsi-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.adminpsi-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.adminpsi-exito {
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #e7f5eb;
+  color: #237047;
+  font-size: 13px;
+}
+
+/* BOTÓN PARA DESHABILITAR PROFESIONAL */
+
+.adminpsi-boton-peligro {
+  padding: 11px 17px;
+  border: 1px solid #e6b8b5;
+  border-radius: 9px;
+  background: #fff0ee;
+  color: #a23e38;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.adminpsi-boton-peligro:hover:not(:disabled) {
+  background: #fbe0dc;
+}
+
+.adminpsi-boton-peligro:disabled {
+  background: #f3f5f3;
+  border-color: #dce4de;
+  color: #899a8e;
+  cursor: not-allowed;
+}
+
+.adminpsi-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.adminpsi-exito {
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  background: #e7f5eb;
+  color: #237047;
+  border-radius: 10px;
+  font-size: 13px;
+}

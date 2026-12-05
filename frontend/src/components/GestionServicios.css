@@ -1,0 +1,348 @@
+
+.adminserv-contenedor {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  color: #263e30;
+}
+
+.adminserv-volver {
+  margin-bottom: 20px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  color: #28764a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminserv-encabezado,
+.adminserv-formulario-header,
+.adminserv-tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.adminserv-encabezado {
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.adminserv-etiqueta {
+  color: #28764a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.adminserv-encabezado h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.adminserv-encabezado p,
+.adminserv-tarjeta-header p {
+  color: #7a8b7d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.adminserv-botones,
+.adminserv-acciones,
+.adminserv-form-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.adminserv-principal,
+.adminserv-secundario,
+.adminserv-desactivar {
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adminserv-principal {
+  border: 1px solid #28764a;
+  background: #28764a;
+  color: white;
+}
+
+.adminserv-secundario {
+  border: 1px solid #d1e3d7;
+  background: white;
+  color: #28764a;
+}
+
+.adminserv-desactivar {
+  border: 1px solid #e2bcb8;
+  background: #fff2f0;
+  color: #a34540;
+}
+
+.adminserv-principal:hover {
+  background: #1f603e;
+}
+
+.adminserv-secundario:hover {
+  background: #f0f7f2;
+}
+
+.adminserv-desactivar:hover {
+  background: #fbe4e1;
+}
+
+.adminserv-contenedor button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* INDICADORES */
+
+.adminserv-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.adminserv-indicador {
+  padding: 24px;
+  border: 1px solid #e0eae3;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminserv-indicador span {
+  display: block;
+  margin-bottom: 12px;
+  color: #78897d;
+  font-size: 13px;
+}
+
+.adminserv-indicador strong {
+  color: #28764a;
+  font-size: 30px;
+}
+
+/* FILTROS Y FORMULARIO */
+
+.adminserv-filtros,
+.adminserv-formulario {
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #dfeae2;
+  border-radius: 15px;
+  background: white;
+}
+
+.adminserv-filtros {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.adminserv-formulario {
+  background: #f8fbf9;
+}
+
+.adminserv-formulario h3 {
+  margin: 0 0 23px;
+  color: #294b36;
+  font-size: 21px;
+}
+
+.adminserv-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.adminserv-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.adminserv-campo label {
+  color: #435d4a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.adminserv-campo input,
+.adminserv-campo select,
+.adminserv-campo textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d3e2d8;
+  border-radius: 9px;
+  background: white;
+  color: #263e30;
+  font: inherit;
+}
+
+.adminserv-campo textarea {
+  resize: vertical;
+}
+
+.adminserv-campo input:focus,
+.adminserv-campo select:focus,
+.adminserv-campo textarea:focus {
+  outline: 2px solid #b9dec5;
+}
+
+.adminserv-ancho {
+  grid-column: 1 / -1;
+}
+
+.adminserv-form-acciones {
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+/* TARJETAS */
+
+.adminserv-listado {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.adminserv-tarjeta {
+  padding: 27px;
+  border: 1px solid #dfeae2;
+  border-radius: 16px;
+  background: white;
+}
+
+.adminserv-tarjeta h3 {
+  margin: 10px 0 5px;
+  color: #294b36;
+  font-size: 20px;
+}
+
+.adminserv-tarjeta-header p {
+  margin-bottom: 15px;
+}
+
+.adminserv-estado {
+  padding: 9px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.adminserv-estado.activo {
+  color: #237047;
+  background: #e4f4e9;
+}
+
+.adminserv-estado.inactivo {
+  color: #a34540;
+  background: #f7e9e8;
+}
+
+.adminserv-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin: 20px 0 26px;
+}
+
+.adminserv-detalles div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.adminserv-detalles span {
+  color: #7b8e80;
+  font-size: 12px;
+}
+
+.adminserv-detalles strong {
+  color: #2e563d;
+  font-size: 18px;
+}
+
+.adminserv-pie {
+  margin-top: 23px;
+  padding-top: 18px;
+  border-top: 1px solid #e7eee9;
+  color: #88958b;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* MENSAJES */
+
+.adminserv-exito {
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #e5f5e9;
+  color: #216e40;
+}
+
+.adminserv-error {
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #9b3934;
+}
+
+.adminserv-vacio {
+  padding: 65px 25px;
+  border: 1px solid #e0eae3;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+}
+
+.adminserv-icono {
+  margin-bottom: 18px;
+  font-size: 40px;
+}
+
+.adminserv-vacio p,
+.adminserv-nota {
+  color: #819084;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.adminserv-nota {
+  margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .adminserv-encabezado,
+  .adminserv-tarjeta-header,
+  .adminserv-formulario-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .adminserv-resumen,
+  .adminserv-filtros,
+  .adminserv-form-grid,
+  .adminserv-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .adminserv-ancho {
+    grid-column: auto;
+  }
+
+  .adminserv-tarjeta,
+  .adminserv-formulario {
+    padding: 20px;
+  }
+}

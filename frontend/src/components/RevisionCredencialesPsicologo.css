@@ -1,0 +1,206 @@
+
+.revpsi-contenedor {
+  margin-top: 22px;
+  padding: 24px;
+  border: 1px solid #d9e7de;
+  border-radius: 14px;
+  background: #f7faf8;
+  color: #294834;
+}
+
+.revpsi-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.revpsi-encabezado h4,
+.revpsi-bloque h4 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #294834;
+}
+
+.revpsi-encabezado p,
+.revpsi-bloque p {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #758a7b;
+}
+
+.revpsi-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.revpsi-resumen > div {
+  padding: 18px;
+  border: 1px solid #dce9e0;
+  border-radius: 11px;
+  background: white;
+}
+
+.revpsi-resumen span {
+  display: block;
+  margin-bottom: 10px;
+  color: #819084;
+  font-size: 12px;
+}
+
+.revpsi-resumen strong {
+  font-size: 23px;
+  color: #28764a;
+}
+
+.revpsi-bloque {
+  margin-top: 17px;
+  padding: 21px;
+  border: 1px solid #dce9e0;
+  border-radius: 12px;
+  background: white;
+}
+
+.revpsi-listado {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.revpsi-certificado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 15px;
+  border: 1px solid #e0eae3;
+  border-radius: 10px;
+}
+
+.revpsi-cert-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.revpsi-cert-info strong {
+  font-size: 14px;
+}
+
+.revpsi-cert-info span {
+  font-size: 12px;
+  color: #819084;
+}
+
+.revpsi-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.revpsi-principal,
+.revpsi-secundario,
+.revpsi-peligro {
+  padding: 10px 15px;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.revpsi-principal {
+  background: #28764a;
+  border: 1px solid #28764a;
+  color: white;
+}
+
+.revpsi-secundario {
+  background: white;
+  border: 1px solid #cee1d4;
+  color: #28764a;
+}
+
+.revpsi-peligro {
+  background: #fff0ee;
+  border: 1px solid #edc5c0;
+  color: #a23e38;
+}
+
+.revpsi-contenedor button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.revpsi-error,
+.revpsi-exito,
+.revpsi-advertencia {
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.revpsi-error {
+  background: #fff0ee;
+  color: #a23e38;
+}
+
+.revpsi-exito {
+  background: #e7f5eb;
+  color: #237047;
+}
+
+.revpsi-advertencia {
+  background: #fff4e6;
+  color: #916322;
+}
+
+.revpsi-faltantes {
+  padding-left: 22px;
+  margin: 15px 0 22px;
+  color: #85652e;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.revpsi-confirmacion {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 20px 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.revpsi-confirmacion input {
+  margin-top: 4px;
+  accent-color: #28764a;
+}
+
+@media (max-width: 800px) {
+  .revpsi-resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .revpsi-certificado,
+  .revpsi-encabezado {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .revpsi-acciones {
+    justify-content: flex-start;
+  }
+
+  .revpsi-contenedor {
+    padding: 16px;
+  }
+}

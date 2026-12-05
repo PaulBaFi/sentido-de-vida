@@ -1,0 +1,53 @@
+.reasig-contenedor {
+  margin-top: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  border: 1px solid #d8e8dd;
+  border-radius: 12px;
+  background: #f7fbf8;
+  color: #294834;
+}
+.reasig-contenedor h4 { margin: 0; color: #294834; font-size: 17px; }
+.reasig-contenedor p { margin: 0; font-size: 13px; color: #66816e; line-height: 1.7; }
+.reasig-contenedor label:not(.reasig-confirmacion) { font-size: 13px; font-weight: 650; }
+.reasig-contenedor select,
+.reasig-contenedor textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbded0;
+  border-radius: 9px;
+  background: #fff;
+  color: #294834;
+  font: inherit;
+  font-size: 14px;
+}
+.reasig-confirmacion { display: flex; gap: 10px; font-size: 13px; line-height: 1.6; }
+.reasig-confirmacion input { align-self: flex-start; margin-top: 4px; accent-color: #28764a; }
+.reasig-boton {
+  align-self: flex-end;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #28764a;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.reasig-boton:disabled { opacity: 0.5; cursor: not-allowed; }
+.reasig-error,
+.reasig-aviso {
+  border-radius: 9px;
+  padding: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.reasig-error { color: #9e332d; background: #fff0ee; }
+.reasig-aviso { color: #856123; background: #fff3df; }
+.reasig-contenedor .reasig-nota { font-size: 11px; color: #7c8f81; }
+@media (max-width: 650px) {
+  .reasig-contenedor { padding: 16px; }
+  .reasig-boton { align-self: stretch; }
+}
